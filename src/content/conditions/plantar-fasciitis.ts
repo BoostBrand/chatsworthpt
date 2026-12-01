@@ -23,6 +23,7 @@ const page: PageContent = {
         title: 'Plantar fasciitis and heel-pain illustration',
         description: 'Illustration of a person holding the back of one foot, with the heel highlighted in red.',
         creditText: 'Rimsha - stock.adobe.com',
+        creator: 'Rimsha',
         acquireLicensePage: 'https://stock.adobe.com/images/person-sitting-on-a-chair-holds-their-foot-in-pain-highlighting-a-sore-heel-and-physical-discomfort/2206020644',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

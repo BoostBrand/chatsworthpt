@@ -24,6 +24,7 @@ const page: PageContent = {
         title: 'Knee pain and anatomy illustration',
         description: 'Illustration of a standing person holding one knee, with a highlighted knee-joint anatomy overlay.',
         creditText: 'startang141 - stock.adobe.com',
+        creator: 'startang141',
         acquireLicensePage: 'https://stock.adobe.com/images/a-person-experiencing-knee-pain-with-a-glowing-joint-overlay-in-a-medical-setting-highlighting-anatomical-discomfort/2091117325',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

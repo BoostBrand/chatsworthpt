@@ -25,6 +25,7 @@ const page: PageContent = {
         title: 'Normal and frozen shoulder joint comparison',
         description: 'Diagram comparing a normal shoulder joint with a frozen shoulder, with joint-capsule and movement labels.',
         creditText: 'Boss - stock.adobe.com',
+        creator: 'Boss',
         acquireLicensePage: 'https://stock.adobe.com/images/normal-shoulder-joint-versus-frozen-shoulder-medical-diagram/2168514790',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: false,

@@ -24,7 +24,7 @@ export function reviewsOf(sections: Section[]): Node[] {
 
 // A licensed stock picture as an ImageObject (25 Oct 2026: the condition illustrations Dr. Edward chose). Credit, license
 // page and terms come from the content file, exactly as the Adobe Stock asset and the file's own metadata give them;
-// creator only when the file names one. Never Chatsworth PT or Boost as author or copyright holder.
+// Creator comes from the embedded metadata or the Adobe Stock contributor byline.
 function stockImageNode(img: ImageRef, id: string, aboutId: string): Node {
   const s = img.stock!;
   const px = (value: number) => ({ '@type': 'QuantitativeValue', value, unitCode: 'E37' });

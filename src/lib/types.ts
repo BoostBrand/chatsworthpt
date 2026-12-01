@@ -36,7 +36,7 @@ export interface StockCredit {
   title: string; // plain name of the picture
   description: string;
   creditText: string; // e.g. 'Shah - stock.adobe.com', as embedded in the file
-  creator?: string; // only when the source file names a creator
+  creator?: string; // verified in the source metadata or Adobe Stock byline
   acquireLicensePage: string; // the Adobe Stock asset page
   license: string; // the Adobe Stock terms
   aiLabel: boolean; // the Adobe asset page shows "Generated with AI" (record only, never rendered)

@@ -24,6 +24,7 @@ const page: PageContent = {
         title: 'Shoulder pain and anatomy illustration',
         description: 'Illustration of a seated man holding his upper arm, with an anatomy overlay highlighting the shoulder.',
         creditText: 'Muhammed - stock.adobe.com',
+        creator: 'Muhammed',
         acquireLicensePage: 'https://stock.adobe.com/images/man-suffering-shoulder-injury-after-workout-with-shoulder-anatomy-overlay-in-gym/2088849649',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

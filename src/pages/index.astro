@@ -21,6 +21,7 @@ const schema = graph([
     encodingFormat: 'image/webp', name: newestImages.booking.title,
     caption: newestImages.booking.alt, description: newestImages.booking.description,
     creditText: newestImages.booking.stock.creditText,
+    creator: { '@type': 'Person', name: newestImages.booking.stock.creator },
     acquireLicensePage: newestImages.booking.stock.acquireLicensePage,
     license: newestImages.booking.stock.license,
   },

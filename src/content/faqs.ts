@@ -45,6 +45,7 @@ const page: PageContent = {
     "title": "女性医師とQ&A",
     "description": "Woman wearing a white coat and stethoscope, looking toward a blue Q while her hands are held under the Q and a pink A on a pale background.",
     "creditText": "metamorworks - stock.adobe.com",
+    "creator": "metamorworks",
     "acquireLicensePage": "https://stock.adobe.com/images/q-a/965087461",
     "license": "https://stock.adobe.com/license-terms",
     "aiLabel": false

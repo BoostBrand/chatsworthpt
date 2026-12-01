@@ -25,6 +25,7 @@ const page: PageContent = {
         title: 'Damaged knee and replacement joint comparison',
         description: 'Side-by-side illustration of a damaged knee joint and a knee-replacement implant.',
         creditText: 'Naveed - stock.adobe.com',
+        creator: 'Naveed',
         acquireLicensePage: 'https://stock.adobe.com/images/damaged-knee-joint-and-total-knee-replacement-implant-comparison-with-detailed-orthopedic-surgery-anatomy-illustration-isolated-on-white-background/2019918203',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

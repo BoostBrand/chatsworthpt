@@ -24,6 +24,7 @@ const page: PageContent = {
         title: 'Lumbar herniated-disc illustration',
         description: 'Lumbar spine illustration with a protruding disc and nearby nerve highlighted.',
         creditText: 'Billah - stock.adobe.com',
+        creator: 'Billah',
         acquireLicensePage: 'https://stock.adobe.com/images/lumbar-spine-herniation-a-detailed-3d-medical-illustration-depicting-a-lumbar-spine-segment-with-a-painful-herniated-disc-causing-nerve-compression/2034326479',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

@@ -23,6 +23,7 @@ const page: PageContent = {
         title: 'Cervical spine and pinched-nerve illustration',
         description: 'Rear-view illustration of neck vertebrae, muscles and nerves, with one area highlighted in red.',
         creditText: 'Nazlykhan - stock.adobe.com',
+        creator: 'Nazlykhan',
         acquireLicensePage: 'https://stock.adobe.com/images/anatomy-of-human-cervical-spine-with-nerves-and-muscles-cervical-radiculopathy-or-herniated-disc-showing-pinched-nerve-inflammation-medical-visualization-of-neck-pain-and-injury/2008747282',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

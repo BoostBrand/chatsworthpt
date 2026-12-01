@@ -24,6 +24,7 @@ const page: PageContent = {
         title: 'Basketball ankle-injury illustration',
         description: 'Illustration of a basketball player seated on a court holding an ankle, with the painful area highlighted.',
         creditText: 'Andefastudio - stock.adobe.com',
+        creator: 'Andefastudio',
         acquireLicensePage: 'https://stock.adobe.com/images/basketball-player-clutching-injured-ankle-on-court/2068150277',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

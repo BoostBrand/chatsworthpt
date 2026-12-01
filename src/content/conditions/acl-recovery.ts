@@ -24,6 +24,7 @@ const page: PageContent = {
         title: 'Football player and ACL injury illustration',
         description: 'Illustration of a football player beside an enlarged knee joint with the ACL injury highlighted.',
         creditText: 'Jayk - stock.adobe.com',
+        creator: 'Jayk',
         acquireLicensePage: 'https://stock.adobe.com/images/illustration-of-a-football-player-with-a-torn-acl-ligament-in-his-knee/2150105535',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,
