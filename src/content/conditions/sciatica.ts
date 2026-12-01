@@ -23,6 +23,7 @@ const page: PageContent = {
         title: 'Sciatica nerve-pain illustration',
         description: 'Illustration of a seated man holding his lower back, with a highlighted nerve path extending into his leg.',
         creditText: 'Shah - stock.adobe.com',
+        creator: 'Shah',
         acquireLicensePage: 'https://stock.adobe.com/images/man-suffering-from-severe-sciatic-nerve-pain-and-lower-back-discomfort-in-medical-office/2166068872',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,

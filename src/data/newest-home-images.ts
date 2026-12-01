@@ -92,6 +92,7 @@ export default {
       "title": "Book Appointment Stethoscope Banner",
       "description": "Wide illustrated scene with smiling stethoscope and calendar characters and floating paperwork at left; BOOK APPOINTMENT text at right.",
       "creditText": "boivinnicolas - stock.adobe.com",
+      "creator": "boivinnicolas",
       "acquireLicensePage": "https://stock.adobe.com/images/book-appointment-stethoscope-banner/2123711257",
       "license": "https://stock.adobe.com/license-terms",
       "aiLabel": true

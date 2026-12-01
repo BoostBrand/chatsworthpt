@@ -182,10 +182,12 @@ assert [(q, a) for q, a in faq_html] == [(m['name'], m['acceptedAnswer']['text']
 
 clinic = next(n for n in ld['@graph'] if n['@type'] == 'Physiotherapy')
 video = next(n for n in ld['@graph'] if n['@type'] == 'VideoObject')
-# 25 Oct 2026: preserve the master's existing day-only value. MP4 creation_time describes the file, not verified
-# first online publication. Do not infer an upload time or timezone merely to suppress optional Google warnings.
-if video['uploadDate'] != '2026-04-12':
-    sys.exit(f"Video uploadDate changed in the master: {video['uploadDate']}")
+# The draft dates the source ad. The 42-second website edit first went public with
+# Sites deployment appgdep_6ad854c378708191b8784ad3309b3863. Its audio and video streams
+# match the clinic's current MP4. Use that edition's publication time.
+if video['duration'] != 'PT43S' or 'matt-frozen-shoulder-story-chatsworth-pt.mp4' not in video['contentUrl']:
+    sys.exit('Verify the publication date for the replacement homepage video.')
+video['uploadDate'] = '2026-10-21T06:01:07Z'
 reviews = [{'name': r['author']['name'], 'body': r['reviewBody']} for r in clinic['review']]
 
 hero_js = src[src.index('  // Hero: measure where the headline naturally breaks'):src.index('  // Header nav: one underline')]
@@ -239,6 +241,7 @@ const schema = graph([
     encodingFormat: 'image/webp', name: newestImages.booking.title,
     caption: newestImages.booking.alt, description: newestImages.booking.description,
     creditText: newestImages.booking.stock.creditText,
+    creator: { '@type': 'Person', name: newestImages.booking.stock.creator },
     acquireLicensePage: newestImages.booking.stock.acquireLicensePage,
     license: newestImages.booking.stock.license,
   },
@@ -270,10 +273,11 @@ const schema = graph([
     name: newestImages.hero.title,
     caption: newestImages.hero.alt,
     description: newestImages.hero.description,
+    creator: PORTRAIT.creator,
+    creditText: PORTRAIT.creditText,
   },
   {
-    // 25 Oct 2026: the clinic-entrance portrait. Credit as embedded in the source file; the source names no
-    // verified creator or copyright holder, so neither is claimed here.
+    // A second rendition of the same entrance photograph used for the homepage hero.
     '@type': 'ImageObject',
     '@id': `${SITE_URL_SLASH}#portrait`,
     contentUrl: abs(PORTRAIT.src),
@@ -284,6 +288,7 @@ const schema = graph([
     name: PORTRAIT.title,
     caption: PORTRAIT.alt,
     description: PORTRAIT.description,
+    creator: PORTRAIT.creator,
     creditText: PORTRAIT.creditText,
     about: { '@id': PERSON_ID },
   },

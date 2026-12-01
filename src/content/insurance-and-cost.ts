@@ -45,6 +45,7 @@ const page: PageContent = {
     "title": "medical billing document and dollar banknote, calculator, stethoscope. medical treatment expense concept.",
     "description": "Photograph of a form marked MEDICAL BILLING beneath dollar banknotes and a stethoscope, with part of a calculator visible.",
     "creditText": "utah51 - stock.adobe.com",
+    "creator": "utah51",
     "acquireLicensePage": "https://stock.adobe.com/images/medical-billing-document-and-dollar-banknote-calculator-stethoscope-medical-treatment-expense-concept/929987440",
     "license": "https://stock.adobe.com/license-terms",
     "aiLabel": false

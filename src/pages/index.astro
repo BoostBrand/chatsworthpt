@@ -21,6 +21,7 @@ const schema = graph([
     encodingFormat: 'image/webp', name: newestImages.booking.title,
     caption: newestImages.booking.alt, description: newestImages.booking.description,
     creditText: newestImages.booking.stock.creditText,
+    creator: { '@type': 'Person', name: newestImages.booking.stock.creator },
     acquireLicensePage: newestImages.booking.stock.acquireLicensePage,
     license: newestImages.booking.stock.license,
   },
@@ -52,10 +53,11 @@ const schema = graph([
     name: newestImages.hero.title,
     caption: newestImages.hero.alt,
     description: newestImages.hero.description,
+    creator: PORTRAIT.creator,
+    creditText: PORTRAIT.creditText,
   },
   {
-    // 25 Oct 2026: the clinic-entrance portrait. Credit as embedded in the source file; the source names no
-    // verified creator or copyright holder, so neither is claimed here.
+    // A second rendition of the same entrance photograph used for the homepage hero.
     '@type': 'ImageObject',
     '@id': `${SITE_URL_SLASH}#portrait`,
     contentUrl: abs(PORTRAIT.src),
@@ -66,6 +68,7 @@ const schema = graph([
     name: PORTRAIT.title,
     caption: PORTRAIT.alt,
     description: PORTRAIT.description,
+    creator: PORTRAIT.creator,
     creditText: PORTRAIT.creditText,
     about: { '@id': PERSON_ID },
   },

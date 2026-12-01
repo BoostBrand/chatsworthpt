@@ -18,7 +18,7 @@ export const CLINIC_REF = { '@type': CLINIC_TYPE, '@id': CLINIC_ID, name: BUSINE
 
 // Dr. Edward at the clinic entrance (25 Oct 2026, Vlad): suit, window lettering "C - Chatsworth Physical Therapy",
 // "19851 #105" over the door. Drive 1srQnp2qK6VWDSdC7rD_74EaeggTWl7Y3 (CPT Images for 2nd citation-blast); square,
-// uncropped, at 480, 768, 1200 and 1600 px. Credit as embedded in the source; no creator or copyright is claimed.
+// uncropped, at 480, 768, 1200 and 1600 px. Boost confirmed it photographed this image for the clinic.
 export const PORTRAIT = {
   src: '/img/dr-edward-shut-chatsworth-clinic-entrance-1600.webp',
   width: 1600,
@@ -26,7 +26,8 @@ export const PORTRAIT = {
   alt: 'Dr. Edward Shut standing outside Chatsworth Physical Therapy beside the clinic entrance at 19851 Nordhoff Place.',
   title: 'Dr. Edward Shut at the Chatsworth Physical Therapy entrance',
   description: 'Dr. Edward Shut in a dark suit beside the clinic entrance, with Chatsworth Physical Therapy lettering on the window and 19851 #105 above the door.',
-  creditText: 'Chatsworth Physical Therapy',
+  creator: { '@type': 'Organization', name: 'Boost Brand Marketing' },
+  creditText: 'Boost Brand Marketing for Chatsworth Physical Therapy',
 } as const;
 
 type Node = Record<string, unknown>;

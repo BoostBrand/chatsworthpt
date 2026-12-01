@@ -25,6 +25,7 @@ const page: PageContent = {
         title: 'Hip osteoarthritis and replacement comparison',
         description: 'Diagram comparing an arthritic hip joint with a total hip-replacement implant.',
         creditText: 'Boss - stock.adobe.com',
+        creator: 'Boss',
         acquireLicensePage: 'https://stock.adobe.com/images/hip-osteoarthritis-and-total-hip-replacement-medical-comparison/2108558830',
         license: 'https://www.adobe.com/go/stockterms',
         aiLabel: true,
